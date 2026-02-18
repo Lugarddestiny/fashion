@@ -1,0 +1,148 @@
+@import "tailwindcss";
+
+/* =========================
+   Animations
+========================= */
+@keyframes slideDown {
+  from {
+    transform: translateY(-100%);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+.animate-slideDown {
+  animation: slideDown 0.3s ease-out;
+}
+
+body {
+  padding-top: 0;
+}
+
+/* =========================
+   FONT SIZES
+========================= */
+/* Body & UI */
+.font-tiny {
+  font-size: 0.75rem;
+} /* 12px */
+.font-small {
+  font-size: 0.875rem;
+} /* 14px */
+.font-base {
+  font-size: 1rem;
+} /* 16px */
+/* .font-medium {
+  font-size: 1.125rem;
+}  */
+.font-large {
+  font-size: 1.25rem;
+} /* 20px */
+
+/* Fashion Headers */
+.font-xlarge {
+  font-size: 1.5rem;
+} /* 24px */
+.font-xxlarge {
+  font-size: 1.875rem;
+} /* 30px */
+.font-huge {
+  font-size: 2.25rem;
+} /* 36px */
+.font-hero {
+  font-size: 3.75rem;
+} /* 60px – DESKTOP HERO */
+
+/* Mobile hero */
+@media (max-width: 768px) {
+  .font-hero {
+    font-size: 2rem;
+  } /* 32px */
+}
+
+/* =========================
+   FONT FAMILIES (REAL FASHION)
+========================= */
+.font-sans {
+  font-family:
+    Helvetica,
+    Arial,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    sans-serif;
+}
+
+/* High-fashion serif (Didot/Bodoni style) */
+.font-serif {
+  font-family:
+    "Didot", "Bodoni MT", "Libre Bodoni", "Playfair Display", Georgia, serif;
+}
+
+.font-mono {
+  font-family: Menlo, Monaco, Consolas, "Liberation Mono", monospace;
+}
+
+/* =========================
+   CONTAINERS
+========================= */
+.container-small {
+  max-width: 640px;
+  margin: auto;
+  padding: 0 1rem;
+}
+
+.container-medium {
+  max-width: 768px;
+  margin: auto;
+  padding: 0 1rem;
+}
+
+.container-large {
+  max-width: 1024px;
+  margin: auto;
+  padding: 0 1rem;
+}
+
+.container-xlarge {
+  max-width: 1280px;
+  margin: auto;
+  padding: 0 1rem;
+}
+
+.container-full {
+  max-width: 100%;
+  margin: auto;
+  padding: 0 1rem;
+}
+
+/* =========================
+   COLORS – MAIN COLOR RED
+========================= */
+.color-primary {
+  color: #c1121f;
+}
+.bg-primary {
+  background-color: #c1121f;
+}
+.border-primary {
+  border-color: #c1121f;
+}
+
+/* Neutral fashion blacks */
+.color-dark {
+  color: #111111;
+}
+.bg-dark {
+  background-color: #111111;
+}
+
+.color-light {
+  color: #fafafa;
+}
+.bg-light {
+  background-color: #fafafa;
+}
